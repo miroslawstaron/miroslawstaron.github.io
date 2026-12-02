@@ -1,5 +1,5 @@
 window.STATS = {
- "generatedAt": "2026-12-01T01:31:39+00:00",
+ "generatedAt": "2026-12-02T01:31:36+00:00",
  "profile": {
   "login": "miroslawstaron",
   "name": "Miroslaw Staron",
@@ -35,7 +35,7 @@ window.STATS = {
    }
   ]
  },
- "restrictedContributions": 313,
+ "restrictedContributions": 308,
  "days": [
   {
    "date": "2013-09-01",
@@ -48349,12 +48349,12 @@ window.STATS = {
   },
   {
    "date": "2026-11-23",
-   "commits": 1,
+   "commits": 4,
    "prs": 0,
    "prsMerged": 0,
    "issues": 0,
    "reviews": 0,
-   "other": 5,
+   "other": 2,
    "total": 6
   },
   {
@@ -48419,16 +48419,26 @@ window.STATS = {
   },
   {
    "date": "2026-11-30",
-   "commits": 1,
+   "commits": 2,
    "prs": 0,
    "prsMerged": 0,
    "issues": 0,
    "reviews": 0,
-   "other": 1,
+   "other": 0,
    "total": 2
   },
   {
    "date": "2026-12-01",
+   "commits": 2,
+   "prs": 0,
+   "prsMerged": 0,
+   "issues": 0,
+   "reviews": 0,
+   "other": 0,
+   "total": 2
+  },
+  {
+   "date": "2026-12-02",
    "commits": 0,
    "prs": 0,
    "prsMerged": 0,
@@ -48502,7 +48512,7 @@ window.STATS = {
   },
   {
    "name": "miroslawstaron/miroslawstaron.github.io",
-   "commits": 64,
+   "commits": 65,
    "private": false,
    "language": "JavaScript",
    "color": "#f1e05a",
@@ -48550,7 +48560,8 @@ window.STATS = {
     "2026-11-04": 1,
     "2026-11-03": 1,
     "2026-11-02": 1,
-    "2026-11-01": 1
+    "2026-11-01": 1,
+    "2026-12-01": 1
    }
   },
   {
@@ -48839,6 +48850,18 @@ window.STATS = {
    "color": "#e34c26",
    "daily": {
     "2026-06-16": 5
+   }
+  },
+  {
+   "name": "miroslawstaron/PM_framework_simulation",
+   "commits": 5,
+   "private": false,
+   "language": "Python",
+   "color": "#3572A5",
+   "daily": {
+    "2026-11-30": 1,
+    "2026-11-23": 3,
+    "2026-12-01": 1
    }
   },
   {
